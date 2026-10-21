@@ -1,1 +1,18 @@
-Welcome to the monew_advanced wiki!
+# Monew Wiki
+
+| 쪽 | 내용 |
+|---|---|
+| [성능 테스트](성능-테스트) | 댓글 첫 페이지 조회를 인덱스 → 캐시 → 서버 2대 순으로 잰 결과 |
+| [설계 결정](설계-결정) | 캐시 대상, 쓰기 뒤 캐시 지우기, 분산 락, 서버 확장을 고른 이유 |
+
+## 블로그 글
+
+- [캐시가 틀린 답을 주고 있었다](https://velog.io/@quokkajoa/캐시가-틀린-답을-주고-있었다)
+- [어디서 막히는지 단계별로 재기](https://velog.io/@quokkajoa/어디서-막히는지-단계별로-재기)
+- [분산 락을 넣었다가 끈 이유](https://velog.io/@quokkajoa/분산-락을-넣었다가-끈-이유)
+
+## 저장소의 관련 파일
+
+- `k6/test3.js` : 부하 스크립트
+- `benchmark/01-generate-data.sql` : 측정 데이터 생성기
+- `create_tables.sql` : 테이블과 인덱스 두 개
